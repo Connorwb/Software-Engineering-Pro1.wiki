@@ -1,4 +1,0 @@
-Functional
-* 
-Non-Functional
-* 
